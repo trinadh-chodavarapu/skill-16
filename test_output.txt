@@ -1,0 +1,29 @@
+﻿============================================
+  SWAGGER UI & API DOCUMENTATION OUTPUT
+============================================
+
+Swagger UI URL: http://localhost:8080/swagger-ui.html
+Swagger UI Status: 200 OK
+
+API Title: Student Management System API
+API Version: 1.0.0
+
+Documented Endpoints:
+  GET /students/{id} -> Retrieve a student by ID
+  PUT /students/{id} -> Update a student
+  DELETE /students/{id} -> Delete a student
+  GET /students -> Retrieve all students
+  POST /students -> Add a new student
+
+============================================
+  CRUD OPERATIONS TEST
+============================================
+1. CREATE: id=5, name=Alice Johnson, email=alice@example.com, course=Computer Science
+2. CREATE: id=6, name=Bob Smith, email=bob@example.com, course=Mathematics
+3. READ ALL: 4 students found
+4. READ BY ID: name=Alice Johnson, course=Computer Science
+5. UPDATE: name=Alice Updated, email=alice.updated@example.com, course=Data Science
+6. DELETE: Student deleted successfully with id: 6
+7. FINAL READ ALL: 3 student(s) remaining
+
+ALL TESTS PASSED!
